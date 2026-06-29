@@ -10,3 +10,4 @@ streamlit-option-menu
 streamlit-lottie
 Pillow
 python-dotenv
+matplotlib
