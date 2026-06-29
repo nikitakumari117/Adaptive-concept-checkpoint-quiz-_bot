@@ -1,0 +1,8 @@
+image_path = Path("assets/robot.png")
+
+if image_path.exists():
+    image = Image.open(image_path)
+    st.image(image, use_container_width=True)
+
+
+ 

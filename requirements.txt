@@ -1,0 +1,12 @@
+streamlit
+groq
+tavily-python
+pymongo
+reportlab
+pandas
+plotly
+streamlit-extras
+streamlit-option-menu
+streamlit-lottie
+Pillow
+python-dotenv

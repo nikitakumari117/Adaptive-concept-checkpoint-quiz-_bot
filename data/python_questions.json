@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "question": "What is a List in Python?",
+        "options": [
+            "A mutable data type",
+            "An immutable data type",
+            "A loop",
+            "A function"
+        ],
+        "answer": "A mutable data type",
+        "hint": "Think about whether elements can be changed.",
+        "difficulty": "Easy",
+        "topic": "Lists"
+    },
+    {
+        "id": 2,
+        "question": "Which keyword is used to define a function?",
+        "options": [
+            "func",
+            "define",
+            "def",
+            "function"
+        ],
+        "answer": "def",
+        "hint": "It has only three letters.",
+        "difficulty": "Easy",
+        "topic": "Functions"
+    },
+    {
+        "id": 3,
+        "question": "Which loop is used when the number of iterations is known?",
+        "options": [
+            "while",
+            "for",
+            "do while",
+            "repeat"
+        ],
+        "answer": "for",
+        "hint": "It is commonly used with range().",
+        "difficulty": "Medium",
+        "topic": "Loops"
+    },
+    {
+        "id": 4,
+        "question": "Which of the following is an immutable data type?",
+        "options": [
+            "List",
+            "Dictionary",
+            "Tuple",
+            "Set"
+        ],
+        "answer": "Tuple",
+        "hint": "It uses parentheses ().",
+        "difficulty": "Medium",
+        "topic": "Tuple"
+    },
+    {
+        "id": 5,
+        "question": "Which keyword is used for inheritance?",
+        "options": [
+            "extends",
+            "inherits",
+            "class",
+            "No keyword"
+        ],
+        "answer": "No keyword",
+        "hint": "Python uses parentheses after the class name.",
+        "difficulty": "Hard",
+        "topic": "OOP"
+    }
+]
