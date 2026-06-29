@@ -7,11 +7,11 @@ from dotenv import load_dotenv
 
 load_dotenv()
 # ---------------- CONFIG ---------------- #
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
+GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
+TAVILY_API_KEY = st.secrets["TAVILY_API_KEY"]
 
-groq_client = Groq(api_key= GROQ_API_KEY)
-tavily = TavilyClient(api_key= TAVILY_API_KEY)
+groq_client = Groq(api_key=GROQ_API_KEY)
+tavily = TavilyClient(api_key=TAVILY_API_KEY)
 
 st.set_page_config(page_title="Adaptive Concept Checkpoint Quiz Bot ", layout="wide", page_icon="🔹")
 
