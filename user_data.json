@@ -37,5 +37,14 @@
         "wrong": 0,
         "total": 0,
         "recent_topics": []
+    },
+    "minu": {
+        "score": 10,
+        "correct": 1,
+        "wrong": 1,
+        "total": 2,
+        "recent_topics": [
+            "computer network"
+        ]
     }
 }
